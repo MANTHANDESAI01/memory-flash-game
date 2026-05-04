@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0a0a0c;
+  --color-surface: #15151a;
+  --color-accent: #00f3ff;
+  --color-danger: #ff006e;
+  --color-text-main: #e0e0e6;
+  --color-text-dim: #71717a;
+}
+
+@layer base {
+  :root {
+    --color-bg: #0a0a0c;
+    --color-surface: #15151a;
+    --color-accent: #00f3ff;
+    --color-accent-glow: rgba(0,243,255,0.4);
+    --color-danger: #ff006e;
+    --color-danger-glow: rgba(255,0,110,0.4);
+    --color-text-main: #e0e0e6;
+    --color-text-dim: #71717a;
+  }
+}
